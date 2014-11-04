@@ -14,5 +14,5 @@
 * Custom node appearance (color, size, etc)
 
 ##Contents
-[[Using Nodelayer|using-nodelayer]]
+[[Using Nodelayer|usage]]
 
