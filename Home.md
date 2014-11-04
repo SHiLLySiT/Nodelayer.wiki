@@ -15,4 +15,5 @@
 
 ##Contents
 [[Using Nodelayer|usage]]
+[[View Changelog|changelog]]
 
