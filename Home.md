@@ -4,6 +4,9 @@
 
 ### Global
 * Middle-click: drag entire canvas around
+* 1: select Add tool
+* 2: select Modify tool
+* 3: select Connect tool
 
 ### Add Tool
 * Left-click: add node at mouse position
