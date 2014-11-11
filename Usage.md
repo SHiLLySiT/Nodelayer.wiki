@@ -18,6 +18,7 @@
 * Left-click a Node: select node
 * Left-click + Drag a Node: move selected nodes
 * Left-click empty space: clear selected nodes
+* Double Left-click a Node: select all nodes on path
 * Right-click a Node: remove node
 
 ### Connect Tool
