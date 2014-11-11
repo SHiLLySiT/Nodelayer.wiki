@@ -1,4 +1,5 @@
 #Nodelayer Wiki
+Node layer is a free and open source path editing tool.
 
 ## Current Features
 * Select and move entire paths
