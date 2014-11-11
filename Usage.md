@@ -7,6 +7,7 @@
 * 1: select Add tool
 * 2: select Modify tool
 * 3: select Connect tool
+* ~: open/close debug console
 
 ### Add Tool
 * Left-click: add node at mouse position
