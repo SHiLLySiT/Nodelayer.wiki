@@ -16,7 +16,8 @@
 
 ### Modify Tool
 * Left-click a Node: select node
-* Left-click + Drag a Node: move node
+* Left-click + Drag a Node: move selected nodes
+* Left-click empty space: clear selected nodes
 * Right-click a Node: remove node
 
 ### Connect Tool
