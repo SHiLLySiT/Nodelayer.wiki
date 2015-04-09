@@ -17,6 +17,7 @@
 
 ### Modify Tool
 * Left-click a Node: select node
+* Shift + Left-click a node: select multiple nodes
 * Left-click + Drag a Node: move selected nodes
 * Left-click empty space: clear selected nodes
 * Double Left-click a Node: select all nodes on path
